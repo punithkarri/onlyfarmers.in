@@ -1,0 +1,26 @@
+{
+  "name": "onlyfarmers-auction",
+  "version": "1.0.0",
+  "description": "Live Auction Website for OnlyFarmers.in - Agricultural produce and livestock auction platform",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "start": "cd backend && npm start"
+  },
+  "keywords": [
+    "auction",
+    "agriculture",
+    "livestock",
+    "farmers",
+    "e-commerce"
+  ],
+  "author": "Yugayatra Retail OPC Private Limited",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
