@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "frontend/package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": "build"
+      }
+    }
+  ],
+  "env": {
+    "REACT_APP_API_URL": "https://api.onlyfarmers.in/api",
+    "REACT_APP_WS_URL": "wss://api.onlyfarmers.in"
+  },
+  "routes": [
+    { "src": "/api/(.*)", "dest": "https://api.onlyfarmers.in/api/$1" },
+    { "src": "/(.*)", "dest": "/$1" }
+  ],
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
+
+
