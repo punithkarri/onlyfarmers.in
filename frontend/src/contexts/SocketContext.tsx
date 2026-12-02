@@ -78,7 +78,7 @@ export const SocketProvider: React.FC<SocketProviderProps> = ({ children }) => {
         if (data.winningBid && data.winningBid.bidderId === user.id) {
           toast.success(`Congratulations! You won the auction "${data.auction.title}"`);
         } else {
-          toast.info(`Auction "${data.auction.title}" has ended`);
+          toast(`Auction "${data.auction.title}" has ended`);
         }
       });
 
@@ -101,7 +101,7 @@ export const SocketProvider: React.FC<SocketProviderProps> = ({ children }) => {
       });
 
       newSocket.on('payment-stage-update', (data) => {
-        toast.info(`Payment stage updated to: ${data.stage.replace('_', ' ')}`);
+        toast(`Payment stage updated to: ${data.stage.replace('_', ' ')}`);
       });
 
       setSocket(newSocket);
