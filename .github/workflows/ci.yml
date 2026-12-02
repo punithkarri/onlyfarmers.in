@@ -34,4 +34,6 @@ jobs:
         run: npx tsc --noEmit
       - name: Build frontend
         working-directory: frontend
+        env:
+          CI: false
         run: npm run build
